@@ -175,5 +175,21 @@ window.CATALOGUE = [
   "titre": "Repérage dans l’espace",
   "fichier": "4e-lecons-reperage-dans-l-espace.pdf",
   "le": "2026-12-21"
+ },
+ {
+  "id": "mxyremb1",
+  "niv": "3e",
+  "type": "fiche",
+  "titre": "Remise à niveau avant le brevet (relatifs, fractions, priorités, proportionnalité, repérage, arithmétique)",
+  "fichier": "3e-fiche-remise-a-niveau-avant-le-brevet.pdf",
+  "le": "2026-12-21"
+ },
+ {
+  "id": "mxyremb2",
+  "niv": "3e",
+  "type": "fiche",
+  "titre": "Remise à niveau avant le brevet (relatifs, fractions, priorités, proportionnalité, repérage, arithmétique) – corrigé",
+  "fichier": "3e-fiche-remise-a-niveau-avant-le-brevet-corrige.pdf",
+  "le": "2026-12-21"
  }
 ];
