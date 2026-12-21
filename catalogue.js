@@ -271,5 +271,29 @@ window.CATALOGUE = [
   "titre": "Remise à niveau avant le brevet (relatifs, fractions, priorités, proportionnalité, repérage, arithmétique) – corrigé",
   "fichier": "3e-fiche-remise-a-niveau-avant-le-brevet-corrige.pdf",
   "le": "2026-12-21"
+ },
+ {
+  "id": "mxxxlchh",
+  "niv": "4e",
+  "type": "reperage",
+  "titre": "Repérage dans l’espace · série 1",
+  "fichier": "4e-reperage-reperage-dans-l-espace-serie-1.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "mxxxlchi",
+  "niv": "4e",
+  "type": "reperage",
+  "titre": "Repérage dans l’espace · série 2",
+  "fichier": "4e-reperage-reperage-dans-l-espace-serie-2.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "mxxxlchj",
+  "niv": "4e",
+  "type": "reperage",
+  "titre": "Repérage dans un cube",
+  "fichier": "4e-reperage-reperage-dans-un-cube.pdf",
+  "le": "2026-12-22"
  }
 ];
