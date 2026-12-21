@@ -1,38 +1,6 @@
 // Écrit par l’atelier à chaque ajout au site.
 window.CATALOGUE = [
  {
-  "id": "mxx0cfck",
-  "niv": "6e",
-  "type": "calcul",
-  "titre": "Règles de calcul",
-  "fichier": "6e-calcul-regles-de-calcul.pdf",
-  "le": "2026-12-21"
- },
- {
-  "id": "mxx0cfcl",
-  "niv": "6e",
-  "type": "calcul",
-  "titre": "Règles de calcul – corrigé",
-  "fichier": "6e-calcul-regles-de-calcul-corrige.pdf",
-  "le": "2026-12-21"
- },
- {
-  "id": "mxx0cfcm",
-  "niv": "6e",
-  "type": "calcul",
-  "titre": "Calculs avec parenthèses",
-  "fichier": "6e-calcul-calculs-avec-parentheses.pdf",
-  "le": "2026-12-21"
- },
- {
-  "id": "mxx0cfcn",
-  "niv": "6e",
-  "type": "calcul",
-  "titre": "Calculs avec parenthèses – corrigé",
-  "fichier": "6e-calcul-calculs-avec-parentheses-corrige.pdf",
-  "le": "2026-12-21"
- },
- {
   "id": "mxx0cfco",
   "niv": "6e",
   "type": "calcul",
