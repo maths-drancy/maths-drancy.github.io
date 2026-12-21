@@ -159,5 +159,21 @@ window.CATALOGUE = [
   "titre": "Additionner et soustraire des fractions relatives – corrigé",
   "fichier": "4e-calcul-additionner-et-soustraire-des-fractions-relatives-corrige.pdf",
   "le": "2026-12-21"
+ },
+ {
+  "id": "mxx4e8jd",
+  "niv": "5e",
+  "type": "lecons",
+  "titre": "Enchaînements d’opérations",
+  "fichier": "5e-lecons-enchainement-d-operations.pdf",
+  "le": "2026-12-21"
+ },
+ {
+  "id": "mxx4e8je",
+  "niv": "4e",
+  "type": "lecons",
+  "titre": "Repérage dans l’espace",
+  "fichier": "4e-lecons-reperage-dans-l-espace.pdf",
+  "le": "2026-12-21"
  }
 ];
