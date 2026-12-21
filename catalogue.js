@@ -33,6 +33,86 @@ window.CATALOGUE = [
   "le": "2026-12-21"
  },
  {
+  "id": "mxxwnz76",
+  "niv": "6e",
+  "type": "calcul",
+  "titre": "Ceinture · multiplier et diviser par 10, 100, 1 000 · n° 1",
+  "fichier": "6e-calcul-ceinture-multiplier-et-diviser-par-10-100-1000-n1.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "mxxwnz77",
+  "niv": "6e",
+  "type": "calcul",
+  "titre": "Ceinture · multiplier et diviser par 10, 100, 1 000 · n° 1 – corrigé",
+  "fichier": "6e-calcul-ceinture-multiplier-et-diviser-par-10-100-1000-n1-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "mxxwnz78",
+  "niv": "6e",
+  "type": "calcul",
+  "titre": "Ceinture · multiplier et diviser par 10, 100, 1 000 · n° 2",
+  "fichier": "6e-calcul-ceinture-multiplier-et-diviser-par-10-100-1000-n2.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "mxxwnz79",
+  "niv": "6e",
+  "type": "calcul",
+  "titre": "Ceinture · multiplier et diviser par 10, 100, 1 000 · n° 2 – corrigé",
+  "fichier": "6e-calcul-ceinture-multiplier-et-diviser-par-10-100-1000-n2-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "mxxwnz7a",
+  "niv": "6e",
+  "type": "calcul",
+  "titre": "Ceinture · multiplier et diviser par 10, 100, 1 000 · n° 3",
+  "fichier": "6e-calcul-ceinture-multiplier-et-diviser-par-10-100-1000-n3.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "mxxwnz7b",
+  "niv": "6e",
+  "type": "calcul",
+  "titre": "Ceinture · multiplier et diviser par 10, 100, 1 000 · n° 3 – corrigé",
+  "fichier": "6e-calcul-ceinture-multiplier-et-diviser-par-10-100-1000-n3-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "mxxwnz7c",
+  "niv": "6e",
+  "type": "calcul",
+  "titre": "Ceinture · multiplier et diviser par 10, 100, 1 000 · n° 4",
+  "fichier": "6e-calcul-ceinture-multiplier-et-diviser-par-10-100-1000-n4.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "mxxwnz7d",
+  "niv": "6e",
+  "type": "calcul",
+  "titre": "Ceinture · multiplier et diviser par 10, 100, 1 000 · n° 4 – corrigé",
+  "fichier": "6e-calcul-ceinture-multiplier-et-diviser-par-10-100-1000-n4-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "mxxwnz7e",
+  "niv": "6e",
+  "type": "calcul",
+  "titre": "Ceinture · multiplier et diviser par 10, 100, 1 000 · n° 5",
+  "fichier": "6e-calcul-ceinture-multiplier-et-diviser-par-10-100-1000-n5.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "mxxwnz7f",
+  "niv": "6e",
+  "type": "calcul",
+  "titre": "Ceinture · multiplier et diviser par 10, 100, 1 000 · n° 5 – corrigé",
+  "fichier": "6e-calcul-ceinture-multiplier-et-diviser-par-10-100-1000-n5-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
   "id": "mxx0cfcs",
   "niv": "5e",
   "type": "calcul",
