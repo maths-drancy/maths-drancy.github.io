@@ -281,6 +281,14 @@ window.CATALOGUE = [
   "le": "2026-12-22"
  },
  {
+  "id": "mxxy8dlj",
+  "niv": "4e",
+  "type": "reperage",
+  "titre": "Repérage dans l’espace · série 1 – corrigé",
+  "fichier": "4e-reperage-reperage-dans-l-espace-serie-1-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
   "id": "mxxxlchi",
   "niv": "4e",
   "type": "reperage",
@@ -289,11 +297,27 @@ window.CATALOGUE = [
   "le": "2026-12-22"
  },
  {
+  "id": "mxxy8dlu",
+  "niv": "4e",
+  "type": "reperage",
+  "titre": "Repérage dans l’espace · série 2 – corrigé",
+  "fichier": "4e-reperage-reperage-dans-l-espace-serie-2-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
   "id": "mxxxlchj",
   "niv": "4e",
   "type": "reperage",
   "titre": "Repérage dans un cube",
   "fichier": "4e-reperage-reperage-dans-un-cube.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "mxxy8dm7",
+  "niv": "4e",
+  "type": "reperage",
+  "titre": "Repérage dans un cube – corrigé",
+  "fichier": "4e-reperage-reperage-dans-un-cube-corrige.pdf",
   "le": "2026-12-22"
  }
 ];
