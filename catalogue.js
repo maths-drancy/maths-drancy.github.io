@@ -833,6 +833,38 @@ window.CATALOGUE = [
   "le": "2026-12-22"
  },
  {
+  "id": "brv3pt1",
+  "niv": "3e",
+  "type": "brevet",
+  "titre": "Pythagore et trigonométrie : 180 exercices du brevet (2013 à 2026)",
+  "fichier": "3e-brevet-pythagore-trigonometrie.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "brv3pt1c",
+  "niv": "3e",
+  "type": "brevet",
+  "titre": "Pythagore et trigonométrie : 180 exercices du brevet (2013 à 2026) – corrigé",
+  "fichier": "3e-brevet-pythagore-trigonometrie-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "brv3st1",
+  "niv": "3e",
+  "type": "brevet",
+  "titre": "Statistiques : 108 exercices du brevet (2013 à 2026)",
+  "fichier": "3e-brevet-statistiques.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "brv3st1c",
+  "niv": "3e",
+  "type": "brevet",
+  "titre": "Statistiques : 108 exercices du brevet (2013 à 2026) – corrigé",
+  "fichier": "3e-brevet-statistiques-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
   "id": "fon4exp1e",
   "niv": "4e",
   "type": "fonctions",
