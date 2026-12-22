@@ -1018,5 +1018,29 @@ window.CATALOGUE = [
   "titre": "La lettre (2) : produire une expression, tester, prouver – corrigé",
   "fichier": "5e-litteral-la-lettre-2-produire-tester-prouver-corrige.pdf",
   "le": "2026-12-22"
+ },
+ {
+  "id": "voirarte",
+  "niv": "tous",
+  "type": "voir",
+  "titre": "Voyages au pays des maths · série d’Arte",
+  "lien": "https://www.arte.tv/fr/videos/RC-021426/voyages-au-pays-des-maths/",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "voirmonka",
+  "niv": "tous",
+  "type": "voir",
+  "titre": "Maths et tiques · le site d’Yvan Monka",
+  "lien": "https://www.maths-et-tiques.fr/",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "voirvillani",
+  "niv": "tous",
+  "type": "voir",
+  "titre": "Tout est mathématique · conférence de Cédric Villani à HEC Paris",
+  "lien": "https://www.youtube.com/watch?v=rLFUnCUyPko",
+  "le": "2026-12-22"
  }
 ];

@@ -3,7 +3,8 @@
   // Onglets : les thèmes ; sous-onglets : les classes. « prevu » : thème affiché même sans document (« À venir »).
   // 4e élément facultatif : les seules classes du thème (une seule classe : pas de sous-onglets).
   var THEMES = [['calcul', 'Calcul', true], ['litteral', 'Calcul littéral', true], ['fonctions', 'Fonctions', true, ['4e', '3e']], ['reperage', 'Repérage', true], ['proportionnalite', 'Proportionnalité', true],['lecons', 'Leçons', true], ['brevet', 'Brevet', true, ['3e']], ['cycle3', 'Cycle 3', true, ['6e']],
-    ['vacances', 'Révisions de vacances'], ['fiche', 'Fiches de révision'], ['exercices', 'Exercices'], ['auto', 'Automatismes du brevet'], ['eval', 'Évaluations passées'], ['autre', 'Autres documents']];
+    ['vacances', 'Révisions de vacances'], ['fiche', 'Fiches de révision'], ['exercices', 'Exercices'], ['auto', 'Automatismes du brevet'], ['eval', 'Évaluations passées'], ['autre', 'Autres documents'],
+    ['voir', 'À voir', true, ['tous']]]; // « À voir » : liens vers d'autres sites (champ « lien » du catalogue), pour toutes les classes
   var CLASSES = [['6e', '6e'], ['5e', '5e'], ['4e', '4e'], ['3e', '3e']];
   var CORR = / – corrigé$/;
   // Corrigés visibles mais non cliquables (grisés) tant que CORRIGES_OUVERTS vaut false ; mettre true pour les rouvrir
@@ -19,7 +20,7 @@
   function ligne(d, L) {
     var li = el('li'), c = L.filter(function (x) { return x.titre === d.titre + ' – corrigé'; })[0];
     var ferme = !CORRIGES_OUVERTS && FICHIER_CORRIGE.test(d.fichier || '');
-    var a = ferme ? el('span', d.titre) : lien(pdf(d), d.titre); a.className = ferme ? 'doc ferme' : 'doc'; if (d.gif) { a.className += ' anime'; a.insertBefore(anim(d.gif), a.firstChild); } li.appendChild(a);
+    var a = ferme ? el('span', d.titre) : lien(d.lien || pdf(d), d.titre); if (d.lien) { a.target = '_blank'; a.rel = 'noopener'; } a.className = ferme ? 'doc ferme' : 'doc'; if (d.gif) { a.className += ' anime'; a.insertBefore(anim(d.gif), a.firstChild); } li.appendChild(a);
     if (c) { var b = CORRIGES_OUVERTS ? lien(pdf(c), 'Corrigé') : el('span', 'Corrigé'); b.className = CORRIGES_OUVERTS ? 'corr' : 'corr ferme'; b.setAttribute('aria-label', 'Corrigé : ' + d.titre + (CORRIGES_OUVERTS ? '' : ' (bientôt disponible)')); if (!CORRIGES_OUVERTS) b.title = 'Corrigé bientôt disponible'; li.appendChild(b); }
     return li;
   }
@@ -37,7 +38,7 @@
     var pos = navT.scrollLeft;
     var h = location.hash.slice(1).split('-'), vus = THEMES.filter(function (t) { return t[2] || docs(t[0]).length; });
     var th = vus.filter(function (t) { return t[0] === h[0]; })[0] || vus[0];
-    var cls = th[3] ? CLASSES.filter(function (c) { return th[3].indexOf(c[0]) >= 0; }) : CLASSES;
+    var cls = th[3] ? th[3].map(function (c) { return [c, c]; }) : CLASSES;
     var avec = cls.filter(function (c) { return docs(th[0], c[0]).length; });
     var cl = cls.filter(function (c) { return c[0] === h[1]; })[0] || avec[0] || cls[0];
     navT.textContent = navC.textContent = liste.textContent = '';
