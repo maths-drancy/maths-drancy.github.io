@@ -8,20 +8,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14161b);--ink:light-dark(#1b1e24,#e8e9ec);--soft:light-dark(#5b6170,#a3a8b4);--line:light-dark(#dfe2e8,#2c3039);--band:light-dark(#1f4e8c,#1b3f70);--tint:light-dark(#eef3fa,#1b2230);--red:light-dark(#d1242f,#ff5a5f);--corbg:light-dark(#fff5f5,#2a1a1c)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14161b);--ink:light-dark(#1b1e24,#e8e9ec);--soft:light-dark(#595959,#a8a8a8);--line:light-dark(#dedede,#333);--tint:light-dark(#f6f6f6,#1f2125);--red:light-dark(#d1242f,#ff5a5f);--corbg:light-dark(#fff5f5,#2a1a1c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
 html{scroll-padding-top:72px}
 h1,h2,h3{font-family:Lexend,system-ui,sans-serif;line-height:1.15}
 .scroll{overflow-x:auto}
-header{background:var(--band);color:#fff}
+header{border-bottom:1px solid var(--line)}
 .wrap{max-width:900px;margin:0 auto;padding:0 18px}
 header .wrap{padding-block:34px 28px}
 header h1{font-size:clamp(32px,6vw,48px);margin:0 0 10px}
-header p{margin:0;max-width:62ch;color:#dfe8f5}
-.id{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:22px;font-size:15px;color:#fff}
-.id span{flex:1 1 180px;border-bottom:1.5px dashed #9fb6d6;padding-bottom:4px}
+header p{margin:0;max-width:62ch;color:var(--soft)}
+.id{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:22px;font-size:15px}
+.id span{flex:1 1 180px;border-bottom:1.5px dashed var(--soft);padding-bottom:4px}
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;gap:6px;align-items:center;padding-block:8px;scrollbar-width:thin}
 nav a{flex:none;text-decoration:none;color:var(--ink);font-weight:700;padding:8px 12px;border-radius:8px}
@@ -33,9 +33,9 @@ button:focus-visible,summary:focus-visible,nav a:focus-visible{outline:3px solid
 main{padding-bottom:60px}
 section.part{padding-top:26px}
 h2{font-size:clamp(26px,4.5vw,34px);margin:28px 0 6px;display:flex;gap:14px;align-items:baseline}
-h2 b{color:var(--band);font-size:1.25em}
-:root[data-theme=dark] h2 b{color:#7fb0ef}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) h2 b{color:#7fb0ef}}
+h2 b{font-size:1.25em}
+
+
 .lead{color:var(--soft);margin:0 0 8px;max-width:68ch}
 article{border-top:1px solid var(--line);padding:18px 0 10px}
 h3{font-size:20px;margin:0 0 8px}
