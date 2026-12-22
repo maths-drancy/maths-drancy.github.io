@@ -833,6 +833,22 @@ window.CATALOGUE = [
   "le": "2026-12-22"
  },
  {
+  "id": "brv3ar1",
+  "niv": "3e",
+  "type": "brevet",
+  "titre": "Arithmétique : 32 exercices du brevet (2013 à 2026)",
+  "fichier": "3e-brevet-arithmetique.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "brv3ar1c",
+  "niv": "3e",
+  "type": "brevet",
+  "titre": "Arithmétique : 32 exercices du brevet (2013 à 2026) – corrigé",
+  "fichier": "3e-brevet-arithmetique-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
   "id": "brv3pt1",
   "niv": "3e",
   "type": "brevet",
