@@ -1028,6 +1028,134 @@ window.CATALOGUE = [
   "le": "2026-12-22"
  },
  {
+  "id": "vac6livae",
+  "niv": "6e",
+  "type": "vacances",
+  "titre": "Livret de fin d’année · de la 6e à la 5e",
+  "fichier": "6e-vacances-livret-de-fin-d-annee.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "vac6livac",
+  "niv": "6e",
+  "type": "vacances",
+  "titre": "Livret de fin d’année · de la 6e à la 5e – corrigé",
+  "fichier": "6e-vacances-livret-de-fin-d-annee-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "vac6livbe",
+  "niv": "6e",
+  "type": "vacances",
+  "titre": "Livret élite, objectif Louis-le-Grand · de la 6e à la 5e",
+  "fichier": "6e-vacances-livret-elite-objectif-louis-le-grand.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "vac6livbc",
+  "niv": "6e",
+  "type": "vacances",
+  "titre": "Livret élite, objectif Louis-le-Grand · de la 6e à la 5e – corrigé",
+  "fichier": "6e-vacances-livret-elite-objectif-louis-le-grand-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "vac5livae",
+  "niv": "5e",
+  "type": "vacances",
+  "titre": "Livret de fin d’année · de la 5e à la 4e",
+  "fichier": "5e-vacances-livret-de-fin-d-annee.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "vac5livac",
+  "niv": "5e",
+  "type": "vacances",
+  "titre": "Livret de fin d’année · de la 5e à la 4e – corrigé",
+  "fichier": "5e-vacances-livret-de-fin-d-annee-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "vac5livbe",
+  "niv": "5e",
+  "type": "vacances",
+  "titre": "Livret élite, objectif Louis-le-Grand · de la 5e à la 4e",
+  "fichier": "5e-vacances-livret-elite-objectif-louis-le-grand.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "vac5livbc",
+  "niv": "5e",
+  "type": "vacances",
+  "titre": "Livret élite, objectif Louis-le-Grand · de la 5e à la 4e – corrigé",
+  "fichier": "5e-vacances-livret-elite-objectif-louis-le-grand-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "vac4livae",
+  "niv": "4e",
+  "type": "vacances",
+  "titre": "Livret de fin d’année · de la 4e à la 3e",
+  "fichier": "4e-vacances-livret-de-fin-d-annee.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "vac4livac",
+  "niv": "4e",
+  "type": "vacances",
+  "titre": "Livret de fin d’année · de la 4e à la 3e – corrigé",
+  "fichier": "4e-vacances-livret-de-fin-d-annee-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "vac4livbe",
+  "niv": "4e",
+  "type": "vacances",
+  "titre": "Livret élite, objectif Louis-le-Grand · de la 4e à la 3e",
+  "fichier": "4e-vacances-livret-elite-objectif-louis-le-grand.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "vac4livbc",
+  "niv": "4e",
+  "type": "vacances",
+  "titre": "Livret élite, objectif Louis-le-Grand · de la 4e à la 3e – corrigé",
+  "fichier": "4e-vacances-livret-elite-objectif-louis-le-grand-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "vac3livae",
+  "niv": "3e",
+  "type": "vacances",
+  "titre": "Livret de fin d’année · de la 3e à la 2de",
+  "fichier": "3e-vacances-livret-de-fin-d-annee.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "vac3livac",
+  "niv": "3e",
+  "type": "vacances",
+  "titre": "Livret de fin d’année · de la 3e à la 2de – corrigé",
+  "fichier": "3e-vacances-livret-de-fin-d-annee-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "vac3livbe",
+  "niv": "3e",
+  "type": "vacances",
+  "titre": "Livret élite, objectif Louis-le-Grand · de la 3e à la 2de",
+  "fichier": "3e-vacances-livret-elite-objectif-louis-le-grand.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "vac3livbc",
+  "niv": "3e",
+  "type": "vacances",
+  "titre": "Livret élite, objectif Louis-le-Grand · de la 3e à la 2de – corrigé",
+  "fichier": "3e-vacances-livret-elite-objectif-louis-le-grand-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
   "id": "voirarte",
   "niv": "tous",
   "type": "voir",
