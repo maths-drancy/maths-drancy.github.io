@@ -2,7 +2,7 @@
   var TOUT = window.CATALOGUE || [];
   // Onglets : les thèmes ; sous-onglets : les classes. « prevu » : thème affiché même sans document (« À venir »).
   // 4e élément facultatif : les seules classes du thème (une seule classe : pas de sous-onglets).
-  var THEMES = [['calcul', 'Calcul', true], ['litteral', 'Calcul littéral', true], ['reperage', 'Repérage', true], ['lecons', 'Leçons', true], ['cycle3', 'Cycle 3', true, ['6e']],
+  var THEMES = [['calcul', 'Calcul', true], ['litteral', 'Calcul littéral', true], ['reperage', 'Repérage', true], ['proportionnalite', 'Proportionnalité', true],['lecons', 'Leçons', true], ['cycle3', 'Cycle 3', true, ['6e']],
     ['vacances', 'Révisions de vacances'], ['fiche', 'Fiches de révision'], ['exercices', 'Exercices'], ['auto', 'Automatismes du brevet'], ['brevet', 'Brevets blancs'], ['eval', 'Évaluations passées'], ['autre', 'Autres documents']];
   var CLASSES = [['6e', '6e'], ['5e', '5e'], ['4e', '4e'], ['3e', '3e']];
   var CORR = / – corrigé$/;

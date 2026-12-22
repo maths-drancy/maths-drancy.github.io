@@ -383,5 +383,149 @@ window.CATALOGUE = [
   "titre": "Repérage dans un cube – corrigé",
   "fichier": "4e-reperage-reperage-dans-un-cube-corrige.pdf",
   "le": "2026-12-22"
+ },
+ {
+  "id": "prop6s1e",
+  "niv": "6e",
+  "type": "proportionnalite",
+  "titre": "Compléter un tableau de proportionnalité · série 1",
+  "fichier": "6e-proportionnalite-completer-un-tableau-serie-1.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "prop6s1c",
+  "niv": "6e",
+  "type": "proportionnalite",
+  "titre": "Compléter un tableau de proportionnalité · série 1 – corrigé",
+  "fichier": "6e-proportionnalite-completer-un-tableau-serie-1-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "prop6s2e",
+  "niv": "6e",
+  "type": "proportionnalite",
+  "titre": "Compléter un tableau de proportionnalité · série 2",
+  "fichier": "6e-proportionnalite-completer-un-tableau-serie-2.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "prop6s2c",
+  "niv": "6e",
+  "type": "proportionnalite",
+  "titre": "Compléter un tableau de proportionnalité · série 2 – corrigé",
+  "fichier": "6e-proportionnalite-completer-un-tableau-serie-2-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "prop6s3e",
+  "niv": "6e",
+  "type": "proportionnalite",
+  "titre": "Compléter un tableau de proportionnalité · série 3",
+  "fichier": "6e-proportionnalite-completer-un-tableau-serie-3.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "prop6s3c",
+  "niv": "6e",
+  "type": "proportionnalite",
+  "titre": "Compléter un tableau de proportionnalité · série 3 – corrigé",
+  "fichier": "6e-proportionnalite-completer-un-tableau-serie-3-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "prop5s1e",
+  "niv": "5e",
+  "type": "proportionnalite",
+  "titre": "Coefficient de proportionnalité · série 1",
+  "fichier": "5e-proportionnalite-coefficient-serie-1.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "prop5s1c",
+  "niv": "5e",
+  "type": "proportionnalite",
+  "titre": "Coefficient de proportionnalité · série 1 – corrigé",
+  "fichier": "5e-proportionnalite-coefficient-serie-1-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "prop5s2e",
+  "niv": "5e",
+  "type": "proportionnalite",
+  "titre": "Coefficient de proportionnalité · série 2",
+  "fichier": "5e-proportionnalite-coefficient-serie-2.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "prop5s2c",
+  "niv": "5e",
+  "type": "proportionnalite",
+  "titre": "Coefficient de proportionnalité · série 2 – corrigé",
+  "fichier": "5e-proportionnalite-coefficient-serie-2-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "prop5s3e",
+  "niv": "5e",
+  "type": "proportionnalite",
+  "titre": "Coefficient de proportionnalité · série 3",
+  "fichier": "5e-proportionnalite-coefficient-serie-3.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "prop5s3c",
+  "niv": "5e",
+  "type": "proportionnalite",
+  "titre": "Coefficient de proportionnalité · série 3 – corrigé",
+  "fichier": "5e-proportionnalite-coefficient-serie-3-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "prop4s1e",
+  "niv": "4e",
+  "type": "proportionnalite",
+  "titre": "Produit en croix · série 1",
+  "fichier": "4e-proportionnalite-produit-en-croix-serie-1.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "prop4s1c",
+  "niv": "4e",
+  "type": "proportionnalite",
+  "titre": "Produit en croix · série 1 – corrigé",
+  "fichier": "4e-proportionnalite-produit-en-croix-serie-1-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "prop4s2e",
+  "niv": "4e",
+  "type": "proportionnalite",
+  "titre": "Produit en croix · série 2",
+  "fichier": "4e-proportionnalite-produit-en-croix-serie-2.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "prop4s2c",
+  "niv": "4e",
+  "type": "proportionnalite",
+  "titre": "Produit en croix · série 2 – corrigé",
+  "fichier": "4e-proportionnalite-produit-en-croix-serie-2-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "prop4s3e",
+  "niv": "4e",
+  "type": "proportionnalite",
+  "titre": "Produit en croix · série 3",
+  "fichier": "4e-proportionnalite-produit-en-croix-serie-3.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "prop4s3c",
+  "niv": "4e",
+  "type": "proportionnalite",
+  "titre": "Produit en croix · série 3 – corrigé",
+  "fichier": "4e-proportionnalite-produit-en-croix-serie-3-corrige.pdf",
+  "le": "2026-12-22"
  }
 ];
