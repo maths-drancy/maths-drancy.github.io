@@ -671,5 +671,37 @@ window.CATALOGUE = [
   "titre": "Produit en croix · série 3 – corrigé",
   "fichier": "4e-proportionnalite-produit-en-croix-serie-3-corrige.pdf",
   "le": "2026-12-22"
+ },
+ {
+  "id": "lit4eq1e",
+  "niv": "4e",
+  "type": "litteral",
+  "titre": "Résoudre une équation du premier degré",
+  "fichier": "4e-litteral-resoudre-une-equation-du-premier-degre.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lit4eq1c",
+  "niv": "4e",
+  "type": "litteral",
+  "titre": "Résoudre une équation du premier degré – corrigé",
+  "fichier": "4e-litteral-resoudre-une-equation-du-premier-degre-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lit3eq1e",
+  "niv": "3e",
+  "type": "litteral",
+  "titre": "Résoudre une équation (premier degré, produit nul, x² = a)",
+  "fichier": "3e-litteral-resoudre-une-equation.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lit3eq1c",
+  "niv": "3e",
+  "type": "litteral",
+  "titre": "Résoudre une équation (premier degré, produit nul, x² = a) – corrigé",
+  "fichier": "3e-litteral-resoudre-une-equation-corrige.pdf",
+  "le": "2026-12-22"
  }
 ];
