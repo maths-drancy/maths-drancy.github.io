@@ -481,6 +481,14 @@ window.CATALOGUE = [
   "le": "2026-12-22"
  },
  {
+  "id": "mathix4e",
+  "niv": "4e",
+  "type": "reperage",
+  "titre": "Exerciseur en ligne · placer un point dans un pavé (Mathix)",
+  "iframe": "https://mathix.org/reperage/espace",
+  "le": "2026-12-22"
+ },
+ {
   "id": "prop6s1e",
   "niv": "6e",
   "type": "proportionnalite",

@@ -18,6 +18,14 @@
     if (c) { var s = el('span'); s.className = 'corr'; s.appendChild(document.createTextNode(' · ')); s.appendChild(lien(pdf(c), 'corrigé')); li.appendChild(s); }
     return li;
   }
+  // Exerciseur en ligne (champ « iframe » du catalogue) : intégré sous la liste des feuilles
+  function cadre(d) {
+    var s = el('section'), f = el('iframe'), p = el('p'), a = lien(d.iframe, 'Ouvrir l’exerciseur dans un nouvel onglet');
+    s.className = 'exo'; s.appendChild(el('h2', d.titre));
+    f.src = d.iframe; f.title = d.titre; f.loading = 'lazy'; f.setAttribute('scrolling', 'no'); s.appendChild(f);
+    a.target = '_blank'; a.rel = 'noopener'; p.appendChild(a); s.appendChild(p);
+    return s;
+  }
   function montrer() {
     var h = location.hash.slice(1).split('-'), vus = THEMES.filter(function (t) { return t[2] || docs(t[0]).length; });
     var th = vus.filter(function (t) { return t[0] === h[0]; })[0] || vus[0];
@@ -28,9 +36,11 @@
     navC.style.display = cls.length < 2 ? 'none' : '';
     vus.forEach(function (t) { var a = lien('#' + t[0], t[1]); if (t === th) a.setAttribute('aria-current', 'page'); navT.appendChild(a); });
     cls.forEach(function (c) { var a = lien('#' + th[0] + '-' + c[0], c[1]); if (c === cl) a.setAttribute('aria-current', 'page'); navC.appendChild(a); });
-    var L = docs(th[0], cl[0]), seuls = L.filter(function (d) { return !CORR.test(d.titre) || !L.some(function (x) { return x.titre === d.titre.replace(CORR, ''); }); });
+    var tous = docs(th[0], cl[0]), cadres = tous.filter(function (d) { return d.iframe; }), L = tous.filter(function (d) { return !d.iframe; });
+    var seuls = L.filter(function (d) { return !CORR.test(d.titre) || !L.some(function (x) { return x.titre === d.titre.replace(CORR, ''); }); });
     if (seuls.length) { var u = el('ul'); seuls.forEach(function (d) { u.appendChild(ligne(d, L)); }); liste.appendChild(u); }
-    else { var p = el('p', 'À venir.'); p.className = 'rien'; liste.appendChild(p); }
+    else if (!cadres.length) { var p = el('p', 'À venir.'); p.className = 'rien'; liste.appendChild(p); }
+    cadres.forEach(function (d) { liste.appendChild(cadre(d)); });
   }
   addEventListener('hashchange', montrer); montrer();
 })();
