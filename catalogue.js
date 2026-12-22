@@ -417,6 +417,22 @@ window.CATALOGUE = [
   "le": "2026-12-21"
  },
  {
+  "id": "lec6dec1",
+  "niv": "6e",
+  "type": "lecons",
+  "titre": "Nombres décimaux (en couleurs)",
+  "fichier": "6e-lecons-nombres-decimaux.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lec6dec2",
+  "niv": "6e",
+  "type": "lecons",
+  "titre": "Nombres décimaux (version sobre)",
+  "fichier": "6e-lecons-nombres-decimaux-sobre.pdf",
+  "le": "2026-12-22"
+ },
+ {
   "id": "mxyremb1",
   "niv": "3e",
   "type": "fiche",
