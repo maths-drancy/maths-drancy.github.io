@@ -1,6 +1,22 @@
 // Écrit par l’atelier à chaque ajout au site.
 window.CATALOGUE = [
  {
+  "id": "my0dec01",
+  "niv": "6e",
+  "type": "exercices",
+  "titre": "Les nombres décimaux · 55 exercices, corrections dépliables",
+  "fichier": "6e-exercices-nombres-decimaux-corrections-depliables.html",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "my0dec02",
+  "niv": "6e",
+  "type": "exercices",
+  "titre": "Les nombres décimaux · 55 exercices, corrigé à la fin",
+  "fichier": "6e-exercices-nombres-decimaux-corrige-a-la-fin.html",
+  "le": "2026-12-22"
+ },
+ {
   "id": "mxx0cfco",
   "niv": "6e",
   "type": "calcul",
