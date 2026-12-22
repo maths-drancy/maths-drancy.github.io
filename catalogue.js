@@ -833,6 +833,22 @@ window.CATALOGUE = [
   "le": "2026-12-22"
  },
  {
+  "id": "brv3au1",
+  "niv": "3e",
+  "type": "brevet",
+  "titre": "Automatismes : 108 questions du brevet (sujets 2026 et sujets zéro)",
+  "fichier": "3e-brevet-automatismes.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "brv3au1c",
+  "niv": "3e",
+  "type": "brevet",
+  "titre": "Automatismes : 108 questions du brevet (sujets 2026 et sujets zéro) – corrigé",
+  "fichier": "3e-brevet-automatismes-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
   "id": "brv3ar1",
   "niv": "3e",
   "type": "brevet",
