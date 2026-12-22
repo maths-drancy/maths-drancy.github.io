@@ -49,6 +49,14 @@ window.CATALOGUE = [
   "le": "2026-12-22"
  },
  {
+  "id": "cyc3eva1",
+  "niv": "6e",
+  "type": "cycle3",
+  "titre": "Énigmes Évariste · 25 cartes de problèmes (Benjamins et Cadets), 4 par page",
+  "fichier": "6e-cycle3-enigmes-evariste.pdf",
+  "le": "2026-12-22"
+ },
+ {
   "id": "mxx0cfco",
   "niv": "6e",
   "type": "calcul",
