@@ -831,5 +831,53 @@ window.CATALOGUE = [
   "titre": "Identités remarquables – corrigé",
   "fichier": "3e-litteral-identites-remarquables-corrige.pdf",
   "le": "2026-12-22"
+ },
+ {
+  "id": "fon4exp1e",
+  "niv": "4e",
+  "type": "fonctions",
+  "titre": "Exprimer une grandeur en fonction d’une autre",
+  "fichier": "4e-fonctions-exprimer-une-grandeur-en-fonction-d-une-autre.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "fon4exp1c",
+  "niv": "4e",
+  "type": "fonctions",
+  "titre": "Exprimer une grandeur en fonction d’une autre – corrigé",
+  "fichier": "4e-fonctions-exprimer-une-grandeur-en-fonction-d-une-autre-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "fon3ima1e",
+  "niv": "3e",
+  "type": "fonctions",
+  "titre": "Images et antécédents",
+  "fichier": "3e-fonctions-images-et-antecedents.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "fon3ima1c",
+  "niv": "3e",
+  "type": "fonctions",
+  "titre": "Images et antécédents – corrigé",
+  "fichier": "3e-fonctions-images-et-antecedents-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "fon3aff1e",
+  "niv": "3e",
+  "type": "fonctions",
+  "titre": "Fonctions linéaires et affines",
+  "fichier": "3e-fonctions-lineaires-et-affines.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "fon3aff1c",
+  "niv": "3e",
+  "type": "fonctions",
+  "titre": "Fonctions linéaires et affines – corrigé",
+  "fichier": "3e-fonctions-lineaires-et-affines-corrige.pdf",
+  "le": "2026-12-22"
  }
 ];
