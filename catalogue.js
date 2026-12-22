@@ -500,6 +500,14 @@ window.CATALOGUE = [
   "le": "2026-12-22"
  },
  {
+  "id": "lec4pyt2",
+  "niv": "4e",
+  "type": "lecons",
+  "titre": "Théorème de Pythagore",
+  "fichier": "4e-lecons-theoreme-de-pythagore.pdf",
+  "le": "2026-12-22"
+ },
+ {
   "id": "lec4tha1",
   "niv": "4e",
   "type": "lecons",
