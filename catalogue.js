@@ -1,6 +1,22 @@
 // Écrit par l’atelier à chaque ajout au site.
 window.CATALOGUE = [
  {
+  "id": "cyc3c10e",
+  "niv": "6e",
+  "type": "cycle3",
+  "titre": "Compléments à 10 et à 100",
+  "fichier": "6e-cycle3-complements-a-10-et-a-100.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "cyc3c10c",
+  "niv": "6e",
+  "type": "cycle3",
+  "titre": "Compléments à 10 et à 100 – corrigé",
+  "fichier": "6e-cycle3-complements-a-10-et-a-100-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
   "id": "my0dec01",
   "niv": "6e",
   "type": "decimaux",

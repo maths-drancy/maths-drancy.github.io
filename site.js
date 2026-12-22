@@ -1,7 +1,8 @@
 (function () {
   var TOUT = window.CATALOGUE || [];
   // Onglets : les thèmes ; sous-onglets : les classes. « prevu » : thème affiché même sans document (« À venir »).
-  var THEMES = [['calcul', 'Calcul', true], ['decimaux', 'Nombres décimaux'], ['litteral', 'Calcul littéral', true], ['reperage', 'Repérage', true], ['lecons', 'Leçons', true],
+  // 4e élément facultatif : les seules classes du thème (une seule classe : pas de sous-onglets).
+  var THEMES = [['calcul', 'Calcul', true], ['decimaux', 'Nombres décimaux'], ['litteral', 'Calcul littéral', true], ['reperage', 'Repérage', true], ['lecons', 'Leçons', true], ['cycle3', 'Cycle 3', true, ['6e']],
     ['vacances', 'Révisions de vacances'], ['fiche', 'Fiches de révision'], ['exercices', 'Exercices'], ['auto', 'Automatismes du brevet'], ['brevet', 'Brevets blancs'], ['eval', 'Évaluations passées'], ['autre', 'Autres documents']];
   var CLASSES = [['6e', '6e'], ['5e', '5e'], ['4e', '4e'], ['3e', '3e']];
   var CORR = / – corrigé$/;
@@ -20,11 +21,13 @@
   function montrer() {
     var h = location.hash.slice(1).split('-'), vus = THEMES.filter(function (t) { return t[2] || docs(t[0]).length; });
     var th = vus.filter(function (t) { return t[0] === h[0]; })[0] || vus[0];
-    var avec = CLASSES.filter(function (c) { return docs(th[0], c[0]).length; });
-    var cl = CLASSES.filter(function (c) { return c[0] === h[1]; })[0] || avec[0] || CLASSES[0];
+    var cls = th[3] ? CLASSES.filter(function (c) { return th[3].indexOf(c[0]) >= 0; }) : CLASSES;
+    var avec = cls.filter(function (c) { return docs(th[0], c[0]).length; });
+    var cl = cls.filter(function (c) { return c[0] === h[1]; })[0] || avec[0] || cls[0];
     navT.textContent = navC.textContent = liste.textContent = '';
+    navC.style.display = cls.length < 2 ? 'none' : '';
     vus.forEach(function (t) { var a = lien('#' + t[0], t[1]); if (t === th) a.setAttribute('aria-current', 'page'); navT.appendChild(a); });
-    CLASSES.forEach(function (c) { var a = lien('#' + th[0] + '-' + c[0], c[1]); if (c === cl) a.setAttribute('aria-current', 'page'); navC.appendChild(a); });
+    cls.forEach(function (c) { var a = lien('#' + th[0] + '-' + c[0], c[1]); if (c === cl) a.setAttribute('aria-current', 'page'); navC.appendChild(a); });
     var L = docs(th[0], cl[0]), seuls = L.filter(function (d) { return !CORR.test(d.titre) || !L.some(function (x) { return x.titre === d.titre.replace(CORR, ''); }); });
     if (seuls.length) { var u = el('ul'); seuls.forEach(function (d) { u.appendChild(ligne(d, L)); }); liste.appendChild(u); }
     else { var p = el('p', 'À venir.'); p.className = 'rien'; liste.appendChild(p); }
