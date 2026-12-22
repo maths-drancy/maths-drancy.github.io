@@ -380,6 +380,14 @@ window.CATALOGUE = [
   "le": "2026-12-22"
  },
  {
+  "id": "rev4quo1",
+  "niv": "4e",
+  "type": "calcul",
+  "titre": "Révisions quotients · 82 calculs, corrections dépliables",
+  "fichier": "4e-revisions-quotients-corrections-depliables.html",
+  "le": "2026-12-22"
+ },
+ {
   "id": "mxx0cfd2",
   "niv": "4e",
   "type": "calcul",
