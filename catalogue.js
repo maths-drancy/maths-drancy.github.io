@@ -436,6 +436,14 @@ window.CATALOGUE = [
   "le": "2026-12-21"
  },
  {
+  "id": "lec5sol1",
+  "niv": "5e",
+  "type": "lecons",
+  "titre": "Visualiser et représenter des solides",
+  "fichier": "5e-lecons-visualiser-et-representer-des-solides.pdf",
+  "le": "2026-12-22"
+ },
+ {
   "id": "mxx4e8jd",
   "niv": "5e",
   "type": "lecons",
@@ -492,6 +500,14 @@ window.CATALOGUE = [
   "le": "2026-12-22"
  },
  {
+  "id": "lec4don2",
+  "niv": "4e",
+  "type": "lecons",
+  "titre": "Traitement de données (en une page)",
+  "fichier": "4e-lecons-traitement-de-donnees-une-page.pdf",
+  "le": "2026-12-22"
+ },
+ {
   "id": "lec4pyt1",
   "niv": "4e",
   "type": "lecons",
@@ -508,11 +524,75 @@ window.CATALOGUE = [
   "le": "2026-12-22"
  },
  {
+  "id": "lec4pyt3",
+  "niv": "4e",
+  "type": "lecons",
+  "titre": "Théorème de Pythagore (en une page)",
+  "fichier": "4e-lecons-theoreme-de-pythagore-une-page.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lec4ega1",
+  "niv": "4e",
+  "type": "lecons",
+  "titre": "Cas d’égalité des triangles",
+  "fichier": "4e-lecons-cas-d-egalite-des-triangles.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lec4pro1",
+  "niv": "4e",
+  "type": "lecons",
+  "titre": "Proportionnalité",
+  "fichier": "4e-lecons-proportionnalite.pdf",
+  "le": "2026-12-22"
+ },
+ {
   "id": "lec4tha1",
   "niv": "4e",
   "type": "lecons",
   "titre": "Théorème de Thalès",
   "fichier": "4e-lecons-theoreme-de-thales.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lec4tha2",
+  "niv": "4e",
+  "type": "lecons",
+  "titre": "Théorème de Thalès (en une page)",
+  "fichier": "4e-lecons-theoreme-de-thales-une-page.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lec4lit1",
+  "niv": "4e",
+  "type": "lecons",
+  "titre": "Calcul littéral",
+  "fichier": "4e-lecons-calcul-litteral.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lec4pyr1",
+  "niv": "4e",
+  "type": "lecons",
+  "titre": "Pyramide, cylindre et cône de révolution",
+  "fichier": "4e-lecons-pyramide-cylindre-et-cone.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lec4pui1",
+  "niv": "4e",
+  "type": "lecons",
+  "titre": "Puissances",
+  "fichier": "4e-lecons-puissances.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lec4cos1",
+  "niv": "4e",
+  "type": "lecons",
+  "titre": "Trigonométrie : le cosinus",
+  "fichier": "4e-lecons-trigonometrie-le-cosinus.pdf",
   "le": "2026-12-22"
  },
  {
