@@ -225,6 +225,22 @@ window.CATALOGUE = [
   "le": "2026-12-21"
  },
  {
+  "id": "mxxz9298",
+  "niv": "5e",
+  "type": "calcul",
+  "titre": "Ceintures de calcul · enchaînement d’opérations (10 cartes)",
+  "fichier": "5e-calcul-ceintures-de-calcul-enchainement-d-operations.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "mxxz9299",
+  "niv": "5e",
+  "type": "calcul",
+  "titre": "Ceintures de calcul · enchaînement d’opérations (10 cartes) – corrigé",
+  "fichier": "5e-calcul-ceintures-de-calcul-enchainement-d-operations-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
   "id": "mxx0cfd2",
   "niv": "4e",
   "type": "calcul",
