@@ -1127,16 +1127,16 @@ window.CATALOGUE = [
   "id": "vac6livbe",
   "niv": "6e",
   "type": "vacances",
-  "titre": "Livret élite, objectif Louis-le-Grand · de la 6e à la 5e",
-  "fichier": "6e-vacances-livret-elite-objectif-louis-le-grand.pdf",
+  "titre": "Livret élite · de la 6e à la 5e",
+  "fichier": "6e-vacances-livret-elite.pdf",
   "le": "2026-12-22"
  },
  {
   "id": "vac6livbc",
   "niv": "6e",
   "type": "vacances",
-  "titre": "Livret élite, objectif Louis-le-Grand · de la 6e à la 5e – corrigé",
-  "fichier": "6e-vacances-livret-elite-objectif-louis-le-grand-corrige.pdf",
+  "titre": "Livret élite · de la 6e à la 5e – corrigé",
+  "fichier": "6e-vacances-livret-elite-corrige.pdf",
   "le": "2026-12-22"
  },
  {
@@ -1159,16 +1159,16 @@ window.CATALOGUE = [
   "id": "vac5livbe",
   "niv": "5e",
   "type": "vacances",
-  "titre": "Livret élite, objectif Louis-le-Grand · de la 5e à la 4e",
-  "fichier": "5e-vacances-livret-elite-objectif-louis-le-grand.pdf",
+  "titre": "Livret élite · de la 5e à la 4e",
+  "fichier": "5e-vacances-livret-elite.pdf",
   "le": "2026-12-22"
  },
  {
   "id": "vac5livbc",
   "niv": "5e",
   "type": "vacances",
-  "titre": "Livret élite, objectif Louis-le-Grand · de la 5e à la 4e – corrigé",
-  "fichier": "5e-vacances-livret-elite-objectif-louis-le-grand-corrige.pdf",
+  "titre": "Livret élite · de la 5e à la 4e – corrigé",
+  "fichier": "5e-vacances-livret-elite-corrige.pdf",
   "le": "2026-12-22"
  },
  {
@@ -1191,16 +1191,16 @@ window.CATALOGUE = [
   "id": "vac4livbe",
   "niv": "4e",
   "type": "vacances",
-  "titre": "Livret élite, objectif Louis-le-Grand · de la 4e à la 3e",
-  "fichier": "4e-vacances-livret-elite-objectif-louis-le-grand.pdf",
+  "titre": "Livret élite · de la 4e à la 3e",
+  "fichier": "4e-vacances-livret-elite.pdf",
   "le": "2026-12-22"
  },
  {
   "id": "vac4livbc",
   "niv": "4e",
   "type": "vacances",
-  "titre": "Livret élite, objectif Louis-le-Grand · de la 4e à la 3e – corrigé",
-  "fichier": "4e-vacances-livret-elite-objectif-louis-le-grand-corrige.pdf",
+  "titre": "Livret élite · de la 4e à la 3e – corrigé",
+  "fichier": "4e-vacances-livret-elite-corrige.pdf",
   "le": "2026-12-22"
  },
  {
@@ -1223,16 +1223,16 @@ window.CATALOGUE = [
   "id": "vac3livbe",
   "niv": "3e",
   "type": "vacances",
-  "titre": "Livret élite, objectif Louis-le-Grand · de la 3e à la 2de",
-  "fichier": "3e-vacances-livret-elite-objectif-louis-le-grand.pdf",
+  "titre": "Livret élite · de la 3e à la 2de",
+  "fichier": "3e-vacances-livret-elite.pdf",
   "le": "2026-12-22"
  },
  {
   "id": "vac3livbc",
   "niv": "3e",
   "type": "vacances",
-  "titre": "Livret élite, objectif Louis-le-Grand · de la 3e à la 2de – corrigé",
-  "fichier": "3e-vacances-livret-elite-objectif-louis-le-grand-corrige.pdf",
+  "titre": "Livret élite · de la 3e à la 2de – corrigé",
+  "fichier": "3e-vacances-livret-elite-corrige.pdf",
   "le": "2026-12-22"
  },
  {
