@@ -6,6 +6,8 @@
     ['vacances', 'Révisions de vacances'], ['fiche', 'Fiches de révision'], ['exercices', 'Exercices'], ['auto', 'Automatismes du brevet'], ['brevet', 'Brevets blancs'], ['eval', 'Évaluations passées'], ['autre', 'Autres documents']];
   var CLASSES = [['6e', '6e'], ['5e', '5e'], ['4e', '4e'], ['3e', '3e']];
   var CORR = / – corrigé$/;
+  // Corrigés visibles mais non cliquables (grisés) tant que CORRIGES_OUVERTS vaut false ; mettre true pour les rouvrir
+  var CORRIGES_OUVERTS = false, FICHIER_CORRIGE = /-corrige\.pdf$/;
   var navT = document.getElementById('themes'), navC = document.getElementById('classes'), liste = document.getElementById('liste');
   function el(t, txt) { var e = document.createElement(t); if (txt) e.textContent = txt; return e; }
   function lien(href, txt) { var a = el('a', txt); a.href = href; return a; }
@@ -14,8 +16,9 @@
   // Une ligne par feuille ; son corrigé (même titre suivi de « – corrigé ») est mis sur la même ligne
   function ligne(d, L) {
     var li = el('li'), c = L.filter(function (x) { return x.titre === d.titre + ' – corrigé'; })[0];
-    var a = lien(pdf(d), d.titre); a.className = 'doc'; li.appendChild(a);
-    if (c) { var b = lien(pdf(c), 'Corrigé'); b.className = 'corr'; b.setAttribute('aria-label', 'Corrigé : ' + d.titre); li.appendChild(b); }
+    var ferme = !CORRIGES_OUVERTS && FICHIER_CORRIGE.test(d.fichier || '');
+    var a = ferme ? el('span', d.titre) : lien(pdf(d), d.titre); a.className = ferme ? 'doc ferme' : 'doc'; li.appendChild(a);
+    if (c) { var b = CORRIGES_OUVERTS ? lien(pdf(c), 'Corrigé') : el('span', 'Corrigé'); b.className = CORRIGES_OUVERTS ? 'corr' : 'corr ferme'; b.setAttribute('aria-label', 'Corrigé : ' + d.titre + (CORRIGES_OUVERTS ? '' : ' (bientôt disponible)')); if (!CORRIGES_OUVERTS) b.title = 'Corrigé bientôt disponible'; li.appendChild(b); }
     return li;
   }
   // Exerciseur en ligne (champ « iframe » du catalogue) : intégré sous la liste des feuilles

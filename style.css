@@ -28,6 +28,9 @@ li a { text-decoration: none; } li a:hover { text-decoration: underline; }
 .doc { flex: 1; min-width: 0; padding: 12px 8px; overflow-wrap: anywhere; }
 .corr { flex: none; margin-right: 8px; padding: 3px 12px; border: 1px solid #a9b8d3; background: #fff; font-size: 15px; }
 .corr:hover { border-color: var(--lien); }
+/* Corrigés pas encore ouverts : visibles mais grisés et non cliquables */
+.corr.ferme, .corr.ferme:hover { color: #9aa3b2; border-color: #dde2ea; background: #f6f7f9; cursor: default; }
+.doc.ferme { color: #8a93a3; cursor: default; }
 .rien { color: var(--gris); margin: 14px 0 0; }
 /* Exerciseur en ligne intégré (iframe) */
 .exo { margin-top: 32px; } .exo h2 { font-size: 20px; line-height: 1.3; margin: 0 0 10px; }
