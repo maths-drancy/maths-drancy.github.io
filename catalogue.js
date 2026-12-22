@@ -799,5 +799,21 @@ window.CATALOGUE = [
   "titre": "Factoriser – corrigé",
   "fichier": "3e-litteral-factoriser-corrige.pdf",
   "le": "2026-12-22"
+ },
+ {
+  "id": "lit3ir1e",
+  "niv": "3e",
+  "type": "litteral",
+  "titre": "Identités remarquables",
+  "fichier": "3e-litteral-identites-remarquables.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lit3ir1c",
+  "niv": "3e",
+  "type": "litteral",
+  "titre": "Identités remarquables – corrigé",
+  "fichier": "3e-litteral-identites-remarquables-corrige.pdf",
+  "le": "2026-12-22"
  }
 ];
