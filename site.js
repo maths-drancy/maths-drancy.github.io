@@ -14,8 +14,8 @@
   // Une ligne par feuille ; son corrigé (même titre suivi de « – corrigé ») est mis sur la même ligne
   function ligne(d, L) {
     var li = el('li'), c = L.filter(function (x) { return x.titre === d.titre + ' – corrigé'; })[0];
-    li.appendChild(lien(pdf(d), d.titre));
-    if (c) { var s = el('span'); s.className = 'corr'; s.appendChild(document.createTextNode(' · ')); s.appendChild(lien(pdf(c), 'corrigé')); li.appendChild(s); }
+    var a = lien(pdf(d), d.titre); a.className = 'doc'; li.appendChild(a);
+    if (c) { var b = lien(pdf(c), 'Corrigé'); b.className = 'corr'; b.setAttribute('aria-label', 'Corrigé : ' + d.titre); li.appendChild(b); }
     return li;
   }
   // Exerciseur en ligne (champ « iframe » du catalogue) : intégré sous la liste des feuilles
@@ -26,7 +26,10 @@
     a.target = '_blank'; a.rel = 'noopener'; p.appendChild(a); s.appendChild(p);
     return s;
   }
+  // Petit écran : la ligne d'onglets défile ; le bord droit s'estompe tant qu'il reste des onglets à droite
+  function bord() { navT.className = navT.scrollLeft + navT.clientWidth < navT.scrollWidth - 2 ? 'suite' : ''; }
   function montrer() {
+    var pos = navT.scrollLeft;
     var h = location.hash.slice(1).split('-'), vus = THEMES.filter(function (t) { return t[2] || docs(t[0]).length; });
     var th = vus.filter(function (t) { return t[0] === h[0]; })[0] || vus[0];
     var cls = th[3] ? CLASSES.filter(function (c) { return th[3].indexOf(c[0]) >= 0; }) : CLASSES;
@@ -34,13 +37,18 @@
     var cl = cls.filter(function (c) { return c[0] === h[1]; })[0] || avec[0] || cls[0];
     navT.textContent = navC.textContent = liste.textContent = '';
     navC.style.display = cls.length < 2 ? 'none' : '';
-    vus.forEach(function (t) { var a = lien('#' + t[0], t[1]); if (t === th) a.setAttribute('aria-current', 'page'); navT.appendChild(a); });
-    cls.forEach(function (c) { var a = lien('#' + th[0] + '-' + c[0], c[1]); if (c === cl) a.setAttribute('aria-current', 'page'); navC.appendChild(a); });
+    // Changer de thème garde la classe choisie, si ce thème a des documents pour elle
+    vus.forEach(function (t) { var a = lien('#' + t[0] + (cls.length > 1 && docs(t[0], cl[0]).length ? '-' + cl[0] : ''), t[1]); if (t === th) a.setAttribute('aria-current', 'page'); navT.appendChild(a); });
+    cls.forEach(function (c) { var a = lien('#' + th[0] + '-' + c[0], c[1]); if (!docs(th[0], c[0]).length) a.className = 'vide'; if (c === cl) a.setAttribute('aria-current', 'page'); navC.appendChild(a); });
     var tous = docs(th[0], cl[0]), cadres = tous.filter(function (d) { return d.iframe; }), L = tous.filter(function (d) { return !d.iframe; });
     var seuls = L.filter(function (d) { return !CORR.test(d.titre) || !L.some(function (x) { return x.titre === d.titre.replace(CORR, ''); }); });
     if (seuls.length) { var u = el('ul'); seuls.forEach(function (d) { u.appendChild(ligne(d, L)); }); liste.appendChild(u); }
     else if (!cadres.length) { var p = el('p', 'À venir.'); p.className = 'rien'; liste.appendChild(p); }
     cadres.forEach(function (d) { liste.appendChild(cadre(d)); });
+    // L'onglet choisi reste visible dans la ligne
+    var o = navT.querySelector('[aria-current]'), g = o.offsetLeft - 44, dr = o.offsetLeft + o.offsetWidth + 44 - navT.clientWidth;
+    navT.scrollLeft = Math.min(g, Math.max(pos, dr)); bord();
   }
+  navT.addEventListener('scroll', bord); addEventListener('resize', bord);
   addEventListener('hashchange', montrer); montrer();
 })();
