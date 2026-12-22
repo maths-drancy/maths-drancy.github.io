@@ -703,5 +703,101 @@ window.CATALOGUE = [
   "titre": "Résoudre une équation (premier degré, produit nul, x² = a) – corrigé",
   "fichier": "3e-litteral-resoudre-une-equation-corrige.pdf",
   "le": "2026-12-22"
+ },
+ {
+  "id": "cal6dis1e",
+  "niv": "6e",
+  "type": "calcul",
+  "titre": "Distributivité : calculer de tête en décomposant",
+  "fichier": "6e-calcul-distributivite-calculer-de-tete-en-decomposant.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "cal6dis1c",
+  "niv": "6e",
+  "type": "calcul",
+  "titre": "Distributivité : calculer de tête en décomposant – corrigé",
+  "fichier": "6e-calcul-distributivite-calculer-de-tete-en-decomposant-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "cal6dis2e",
+  "niv": "6e",
+  "type": "calcul",
+  "titre": "Distributivité : calculer de tête en regroupant",
+  "fichier": "6e-calcul-distributivite-calculer-de-tete-en-regroupant.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "cal6dis2c",
+  "niv": "6e",
+  "type": "calcul",
+  "titre": "Distributivité : calculer de tête en regroupant – corrigé",
+  "fichier": "6e-calcul-distributivite-calculer-de-tete-en-regroupant-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lit4dev1e",
+  "niv": "4e",
+  "type": "litteral",
+  "titre": "Développer et réduire",
+  "fichier": "4e-litteral-developper-et-reduire.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lit4dev1c",
+  "niv": "4e",
+  "type": "litteral",
+  "titre": "Développer et réduire – corrigé",
+  "fichier": "4e-litteral-developper-et-reduire-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lit4fac1e",
+  "niv": "4e",
+  "type": "litteral",
+  "titre": "Factoriser",
+  "fichier": "4e-litteral-factoriser.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lit4fac1c",
+  "niv": "4e",
+  "type": "litteral",
+  "titre": "Factoriser – corrigé",
+  "fichier": "4e-litteral-factoriser-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lit3dev1e",
+  "niv": "3e",
+  "type": "litteral",
+  "titre": "Double distributivité",
+  "fichier": "3e-litteral-double-distributivite.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lit3dev1c",
+  "niv": "3e",
+  "type": "litteral",
+  "titre": "Double distributivité – corrigé",
+  "fichier": "3e-litteral-double-distributivite-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lit3fac1e",
+  "niv": "3e",
+  "type": "litteral",
+  "titre": "Factoriser",
+  "fichier": "3e-litteral-factoriser.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lit3fac1c",
+  "niv": "3e",
+  "type": "litteral",
+  "titre": "Factoriser – corrigé",
+  "fichier": "3e-litteral-factoriser-corrige.pdf",
+  "le": "2026-12-22"
  }
 ];
