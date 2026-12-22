@@ -19,7 +19,7 @@ window.CATALOGUE = [
  {
   "id": "my0dec01",
   "niv": "6e",
-  "type": "decimaux",
+  "type": "cycle3",
   "titre": "Les nombres décimaux · 55 exercices, corrections dépliables",
   "fichier": "6e-exercices-nombres-decimaux-corrections-depliables.html",
   "le": "2026-12-22"
@@ -27,7 +27,7 @@ window.CATALOGUE = [
  {
   "id": "my0dec02",
   "niv": "6e",
-  "type": "decimaux",
+  "type": "cycle3",
   "titre": "Les nombres décimaux · 55 exercices, corrigé à la fin",
   "fichier": "6e-exercices-nombres-decimaux-corrige-a-la-fin.html",
   "le": "2026-12-22"
