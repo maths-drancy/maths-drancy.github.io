@@ -433,6 +433,30 @@ window.CATALOGUE = [
   "le": "2026-12-22"
  },
  {
+  "id": "lec6ang1",
+  "niv": "6e",
+  "type": "lecons",
+  "titre": "Nommer et comparer des angles",
+  "fichier": "6e-lecons-nommer-et-comparer-des-angles.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lec5rel1",
+  "niv": "5e",
+  "type": "lecons",
+  "titre": "Nombres relatifs (1re partie)",
+  "fichier": "5e-lecons-nombres-relatifs-1re-partie.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lec4don1",
+  "niv": "4e",
+  "type": "lecons",
+  "titre": "Traitement de données",
+  "fichier": "4e-lecons-traitement-de-donnees.pdf",
+  "le": "2026-12-22"
+ },
+ {
   "id": "mxyremb1",
   "niv": "3e",
   "type": "fiche",
