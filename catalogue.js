@@ -35,15 +35,15 @@ window.CATALOGUE = [
  {
   "id": "irempn01",
   "niv": "6e",
-  "type": "exercices",
+  "type": "cycle3",
   "titre": "Restauration et reproduction de figures · 279 fiches classées en 4 niveaux (IREM Paris Nord)",
   "fichier": "6e-exercices-restauration-de-figures-par-difficulte-irem-paris-nord.pdf",
   "le": "2026-12-22"
  },
  {
   "id": "irempn02",
-  "niv": "5e",
-  "type": "exercices",
+  "niv": "6e",
+  "type": "cycle3",
   "titre": "Perspective cavalière · 152 fiches, de la plus proche à la plus éloignée (IREM Paris Nord)",
   "fichier": "5e-exercices-perspective-cavaliere-irem-paris-nord.pdf",
   "le": "2026-12-22"
