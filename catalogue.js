@@ -465,6 +465,14 @@ window.CATALOGUE = [
   "le": "2026-12-22"
  },
  {
+  "id": "lec4tha1",
+  "niv": "4e",
+  "type": "lecons",
+  "titre": "Théorème de Thalès",
+  "fichier": "4e-lecons-theoreme-de-thales.pdf",
+  "le": "2026-12-22"
+ },
+ {
   "id": "mxyremb1",
   "niv": "3e",
   "type": "fiche",
