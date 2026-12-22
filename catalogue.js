@@ -927,5 +927,45 @@ window.CATALOGUE = [
   "titre": "Fonctions linéaires et affines – corrigé",
   "fichier": "3e-fonctions-lineaires-et-affines-corrige.pdf",
   "le": "2026-12-22"
+ },
+ {
+  "id": "lec5let1",
+  "niv": "5e",
+  "type": "lecons",
+  "titre": "La lettre en mathématiques",
+  "fichier": "5e-lecons-la-lettre-en-mathematiques.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lit5let1e",
+  "niv": "5e",
+  "type": "litteral",
+  "titre": "La lettre (1) : simplifier l’écriture et calculer",
+  "fichier": "5e-litteral-la-lettre-1-simplifier-et-calculer.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lit5let1c",
+  "niv": "5e",
+  "type": "litteral",
+  "titre": "La lettre (1) : simplifier l’écriture et calculer – corrigé",
+  "fichier": "5e-litteral-la-lettre-1-simplifier-et-calculer-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lit5let2e",
+  "niv": "5e",
+  "type": "litteral",
+  "titre": "La lettre (2) : produire une expression, tester, prouver",
+  "fichier": "5e-litteral-la-lettre-2-produire-tester-prouver.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "lit5let2c",
+  "niv": "5e",
+  "type": "litteral",
+  "titre": "La lettre (2) : produire une expression, tester, prouver – corrigé",
+  "fichier": "5e-litteral-la-lettre-2-produire-tester-prouver-corrige.pdf",
+  "le": "2026-12-22"
  }
 ];
