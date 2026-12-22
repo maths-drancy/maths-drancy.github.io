@@ -57,6 +57,94 @@ window.CATALOGUE = [
   "le": "2026-12-22"
  },
  {
+  "id": "cyc3vc01",
+  "niv": "6e",
+  "type": "cycle3",
+  "titre": "Cahier de vacances CM2 → 6e · volume 1 (fiches 1 à 9) · livret A4 à plier",
+  "fichier": "6e-cycle3-cahier-vacances-cm2-6e-volume-1-livret-a4.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "cyc3vc02",
+  "niv": "6e",
+  "type": "cycle3",
+  "titre": "Cahier de vacances CM2 → 6e · volume 1 (fiches 1 à 9) · pages A5",
+  "fichier": "6e-cycle3-cahier-vacances-cm2-6e-volume-1-pages-a5.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "cyc3vc03",
+  "niv": "6e",
+  "type": "cycle3",
+  "titre": "Cahier de vacances CM2 → 6e · volume 2 (fiches 10 à 17 et bilan) · livret A4 à plier",
+  "fichier": "6e-cycle3-cahier-vacances-cm2-6e-volume-2-livret-a4.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "cyc3vc04",
+  "niv": "6e",
+  "type": "cycle3",
+  "titre": "Cahier de vacances CM2 → 6e · volume 2 (fiches 10 à 17 et bilan) · pages A5",
+  "fichier": "6e-cycle3-cahier-vacances-cm2-6e-volume-2-pages-a5.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "cyc3vc05",
+  "niv": "6e",
+  "type": "cycle3",
+  "titre": "Cahier de vacances CM2 → 6e · corrigé des volumes 1 et 2",
+  "fichier": "6e-cycle3-cahier-vacances-cm2-6e-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "cyc3vs01",
+  "niv": "6e",
+  "type": "cycle3",
+  "titre": "Cahier de vacances 6e → 5e · version complète (17 fiches) · pages A4",
+  "fichier": "6e-cycle3-cahier-vacances-6e-5e-complet-a4.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "cyc3vs02",
+  "niv": "6e",
+  "type": "cycle3",
+  "titre": "Cahier de vacances 6e → 5e · volume 1 (fiches 1 à 9) · livret A4 à plier",
+  "fichier": "6e-cycle3-cahier-vacances-6e-5e-volume-1-livret-a4.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "cyc3vs03",
+  "niv": "6e",
+  "type": "cycle3",
+  "titre": "Cahier de vacances 6e → 5e · volume 1 (fiches 1 à 9) · pages A5",
+  "fichier": "6e-cycle3-cahier-vacances-6e-5e-volume-1-pages-a5.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "cyc3vs04",
+  "niv": "6e",
+  "type": "cycle3",
+  "titre": "Cahier de vacances 6e → 5e · volume 2 (fiches 10 à 17 et bilan) · livret A4 à plier",
+  "fichier": "6e-cycle3-cahier-vacances-6e-5e-volume-2-livret-a4.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "cyc3vs05",
+  "niv": "6e",
+  "type": "cycle3",
+  "titre": "Cahier de vacances 6e → 5e · volume 2 (fiches 10 à 17 et bilan) · pages A5",
+  "fichier": "6e-cycle3-cahier-vacances-6e-5e-volume-2-pages-a5.pdf",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "cyc3vs06",
+  "niv": "6e",
+  "type": "cycle3",
+  "titre": "Cahier de vacances 6e → 5e · corrigé (version complète et volumes)",
+  "fichier": "6e-cycle3-cahier-vacances-6e-5e-corrige.pdf",
+  "le": "2026-12-22"
+ },
+ {
   "id": "mxx0cfco",
   "niv": "6e",
   "type": "calcul",
