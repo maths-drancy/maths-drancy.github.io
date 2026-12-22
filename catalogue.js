@@ -33,6 +33,33 @@ window.CATALOGUE = [
   "le": "2026-12-22"
  },
  {
+  "id": "cyc3gc01",
+  "niv": "6e",
+  "type": "cycle3",
+  "titre": "Programme de construction · La croix basque",
+  "fichier": "6e-cycle3-construction-croix-basque.pdf",
+  "gif": "6e-construction-croix-basque",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "cyc3gc02",
+  "niv": "6e",
+  "type": "cycle3",
+  "titre": "Programme de construction · Hexagones emboîtés",
+  "fichier": "6e-cycle3-construction-hexagones-emboites.pdf",
+  "gif": "6e-construction-hexagones-emboites",
+  "le": "2026-12-22"
+ },
+ {
+  "id": "cyc3gc03",
+  "niv": "6e",
+  "type": "cycle3",
+  "titre": "Programme de construction · Spirale dans trois cercles",
+  "fichier": "6e-cycle3-construction-spirale-trois-cercles.pdf",
+  "gif": "6e-construction-spirale-trois-cercles",
+  "le": "2026-12-22"
+ },
+ {
   "id": "irempn01",
   "niv": "6e",
   "type": "cycle3",

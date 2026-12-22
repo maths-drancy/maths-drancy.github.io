@@ -27,6 +27,7 @@ ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 540
 li { display: flex; align-items: center; justify-content: space-between; gap: 16px; border-bottom: 1px solid var(--trait); } li:hover { background: #f6f6f6; }
 li a { text-decoration: none; } li a:hover { text-decoration: underline; }
 .doc { flex: 1; min-width: 0; padding: 12px 8px; overflow-wrap: anywhere; }
+.doc.anime { display: flex; align-items: center; gap: 16px; } .anime img { flex: none; width: 96px; height: 96px; mix-blend-mode: multiply; }
 .corr { flex: none; margin-right: 8px; padding: 3px 12px; border: 1px solid #b5b5b5; background: #fff; font-size: 15px; }
 .corr:hover { border-color: var(--texte); }
 /* Corrigés pas encore ouverts : visibles mais grisés et non cliquables */

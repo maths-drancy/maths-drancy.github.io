@@ -13,11 +13,13 @@
   function lien(href, txt) { var a = el('a', txt); a.href = href; return a; }
   function pdf(d) { return 'pdf/' + encodeURIComponent(d.fichier); }
   function docs(th, c) { return TOUT.filter(function (d) { return d.type === th && (!c || d.niv === c); }); }
+  // Animation en boucle devant le titre (champ « gif » du catalogue)
+  function anim(n) { var i = el('img'); i.src = 'gif/' + n + '.gif'; i.alt = ''; i.width = i.height = 96; i.loading = 'lazy'; return i; }
   // Une ligne par feuille ; son corrigé (même titre suivi de « – corrigé ») est mis sur la même ligne
   function ligne(d, L) {
     var li = el('li'), c = L.filter(function (x) { return x.titre === d.titre + ' – corrigé'; })[0];
     var ferme = !CORRIGES_OUVERTS && FICHIER_CORRIGE.test(d.fichier || '');
-    var a = ferme ? el('span', d.titre) : lien(pdf(d), d.titre); a.className = ferme ? 'doc ferme' : 'doc'; li.appendChild(a);
+    var a = ferme ? el('span', d.titre) : lien(pdf(d), d.titre); a.className = ferme ? 'doc ferme' : 'doc'; if (d.gif) { a.className += ' anime'; a.insertBefore(anim(d.gif), a.firstChild); } li.appendChild(a);
     if (c) { var b = CORRIGES_OUVERTS ? lien(pdf(c), 'Corrigé') : el('span', 'Corrigé'); b.className = CORRIGES_OUVERTS ? 'corr' : 'corr ferme'; b.setAttribute('aria-label', 'Corrigé : ' + d.titre + (CORRIGES_OUVERTS ? '' : ' (bientôt disponible)')); if (!CORRIGES_OUVERTS) b.title = 'Corrigé bientôt disponible'; li.appendChild(b); }
     return li;
   }
